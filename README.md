@@ -72,6 +72,7 @@ npm run dev                 # starts on http://localhost:5173
 
 Open `http://localhost:5173` in your browser.
 
+
 ## API overview
 
 | Method | Route | Description |
@@ -93,8 +94,22 @@ Open `http://localhost:5173` in your browser.
 | PUT | `/api/applications/:id/status` | Update applicant status (employer) |
 | GET/POST | `/api/users/saved-jobs` | Save/unsave jobs (seeker) |
 
-## Notes for production
 
-- Set a strong, random `JWT_SECRET` in `.env`.
-- Swap the resume "link" field for real file uploads (e.g. S3 or Cloudinary) if needed.
-- Add rate limiting / helmet to `server.js` before deploying publicly.
+## Clone the Repository
+
+Clone the repository to your local machine:
+git clone https://github.com/harshey-gs/spark-carrers.git
+Navigate to the project directory:
+```bash
+cd your-repository
+```
+
+If required, install the project dependencies:
+```bash
+npm install
+```
+
+Start the development server:
+```bash
+npm run dev
+```
