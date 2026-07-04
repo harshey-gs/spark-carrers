@@ -99,6 +99,7 @@ Open `http://localhost:5173` in your browser.
 
 Clone the repository to your local machine:
 git clone https://github.com/harshey-gs/spark-carrers.git
+
 Navigate to the project directory:
 ```bash
 cd your-repository
